@@ -1,0 +1,84 @@
+:root {
+  color-scheme: dark;
+  --paper: #181a1e;
+  --rail: #131519;
+  --line: #2b2e35;
+  --text: #e2e3e6;
+  --muted: #9c9fa9;
+  --accent: #edcb96;
+  --highlight: #2a2d34;
+  font: 13px -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { margin: 0; display: grid; grid-template-columns: clamp(200px, 22vw, 265px) 1fr; height: 100vh; overflow: hidden; user-select: none; -webkit-user-select: none }
+button, input, select { font: inherit; color: inherit }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0; border: 0; background: transparent; border-radius: 6px; cursor: pointer; color: var(--muted); height: 30px; min-width: 30px }
+button:hover:enabled { background: #ffffff0e; color: white }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px }
+button:disabled { opacity: .38; cursor: default }
+button[aria-pressed=true] { color: var(--accent); background: #edcb9614 }
+svg { flex-shrink: 0 }
+aside, main { display: flex; flex-direction: column; min-width: 0; min-height: 0 }
+aside { background: var(--rail); border-right: 1px solid var(--line) }
+header { display: flex; align-items: center; height: 54px; flex: none; padding: 0 19px; gap: 10px; border-bottom: 1px solid var(--line) }
+aside header { color: #f3e9d8; font: 600 18px Georgia,serif; letter-spacing: -.5px }
+aside header svg { color: var(--accent) }
+.section { display: flex; justify-content: space-between; align-items: center; margin: 24px 20px 11px; color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1.4px; font-weight: 600 }
+#count { letter-spacing: 0; font-size: 11px; font-variant-numeric: tabular-nums }
+nav { overflow: auto; padding: 0 10px; flex: 1 }
+.tab { display: flex; align-items: center; padding: 0 5px 0 0; margin-bottom: 3px; border-radius: 7px; height: 37px; color: var(--muted) }
+.tab:hover { background: #ffffff06 }
+.tab.active { color: #fcf5eb; background: var(--highlight) }
+.tab.moving { outline: 1px solid var(--accent) }
+.tab button { min-width: 23px; height: 25px; color: #969ba6 }
+.tab button:not(.tabName) svg { width: 14px; height: 14px }
+.tab .tabName { flex: 1; min-width: 0; height: 100%; padding: 0 7px 0 10px; justify-content: flex-start; color: inherit; touch-action: none }
+.tabName:hover:enabled { background: transparent }
+.tabName span, #name { overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.tab.active .tabName svg { color: var(--accent) }
+.tab.conflict .tabName svg { color: #ff928d }
+#new { justify-content: flex-start; margin-top: 4px; width: 100%; padding-left: 10px; height: 34px }
+#dropHint { padding: 18px; display: flex; gap: 9px; align-items: center; color: #888e99; font-size: 12px }
+main header { justify-content: space-between; padding-left: 25px }
+#name { font-weight: 500 }
+.tools { display: flex; gap: 3px; align-items: center }
+.tools i { height: 16px; width: 1px; background: var(--line); margin: 0 7px }
+#warning { padding: 10px 22px; color: #ffc9c6; background: #542828; border-bottom: 1px solid #853e3e; line-height: 1.5 }
+#editor { flex: 1; min-height: 0; user-select: text; -webkit-user-select: text }
+#editor .cm-editor { height: 100%; color: var(--text); outline: none }
+#editor .cm-scroller { font: 15px/1.75 'SF Mono', Menlo, monospace; overflow: auto }
+#editor .cm-content { padding: 26px 0 30vh; caret-color: var(--accent) }
+#editor .cm-line { padding: 0 clamp(23px, 3.5vw, 65px) }
+#editor .cm-placeholder { color: #787d89 }
+#editor .cm-cursor { border-left-color: var(--accent) }
+#editor .cm-selectionBackground { background: #3c506d }
+#editor .cm-searchMatch { background: #84633788; outline: 1px solid #b48a50 }
+#editor .cm-searchMatch-selected { background: #986a2e }
+#editor .cm-panels { background: #202229; color: var(--text); border-color: var(--line) }
+#editor .cm-search { padding: 9px 35px 9px 16px; font-size: 12px; line-height: 2.5 }
+#editor .cm-search label { white-space: nowrap }
+#editor .cm-search button, #editor .cm-search input { vertical-align: middle; accent-color: var(--accent) }
+#editor .cm-search button { background: var(--highlight); color: var(--text); border: 1px solid #424650; padding: 0 7px; height: 26px; text-transform: capitalize }
+#editor .cm-search button[name=close] { top: 10px; right: 6px; border: 0; background: transparent }
+#editor .cm-textfield { background: var(--rail); color: var(--text); height: 26px; border: 1px solid #424650; border-radius: 5px; padding: 2px 7px }
+footer { display: flex; align-items: center; flex: none; gap: clamp(10px, 2vw, 25px); height: 34px; padding: 0 19px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11.5px; font-variant-numeric: tabular-nums; white-space: nowrap }
+#status { display: flex; align-items: center; gap: 7px; margin-right: auto }
+#status::before { content: ''; background: var(--accent); width: 6px; height: 6px; border-radius: 50% }
+#status.saved::before { background: #82bfa3 }
+#status.busy::before { background: #92bdec }
+#status.error::before { background: #ed7771 }
+#drop { position: fixed; inset: 12px; border: 2px dashed var(--accent); border-radius: 12px; background: #151619ef; display: grid; place-items: center; color: var(--accent); font-size: 18px; pointer-events: none; z-index: 100 }
+dialog { background: #22252a; color: var(--text); border: 1px solid #41454c; border-radius: 14px; width: 375px; padding: 24px; box-shadow: 0 16px 60px #0005 }
+dialog::backdrop { background: #090a0c99 }
+h2 { font-size: 17px; margin: 0 0 15px }
+dialog p { overflow-wrap: anywhere; line-height: 1.55; color: #c7cbd1 }
+dialog label { display: block; color: #c7cbd1; margin-top: 14px }
+dialog input, dialog select { background: var(--rail); color: var(--text); width: 100%; padding: 8px; margin-top: 6px; border: 1px solid #454850; border-radius: 6px }
+.actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px }
+.actions button { padding: 0 13px; background: #363a42; color: var(--text) }
+.actions .primary, .actions .primary:hover { background: var(--accent); color: var(--rail) }
+.actions .danger, .actions .danger:hover { background: #a83638; color: white }

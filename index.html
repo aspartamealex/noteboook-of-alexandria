@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Notebook of Alexandria</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <aside>
+    <header><svg width="21" height="21" viewBox="210 200 596 570" aria-hidden="true"><path fill="currentColor" d="M242 730L470 272Q510 198 550 272L780 730H669L510 392L352 730Z M406 735L510 518L616 735L510 682Z"/></svg>Alexandria</header>
+    <div class="section">Documents <span id="count"></span></div>
+    <nav aria-label="Documents">
+      <div id="tabs"></div>
+      <button id="new" title="New document (⌘N)">New document</button>
+    </nav>
+    <div id="dropHint">Drop text files to open</div>
+  </aside>
+  <main>
+    <header>
+      <div id="name"></div>
+      <div class="tools">
+        <button id="undo" title="Undo (⌘Z)"></button>
+        <button id="redo" title="Redo (⇧⌘Z)"></button>
+        <i></i>
+        <button id="find" title="Find and replace (⌘F)"></button>
+        <button id="wrap" title="Wrap lines (⌥Z)"></button>
+      </div>
+    </header>
+    <div id="warning" role="alert" hidden></div>
+    <div id="editor"></div>
+    <footer>
+      <span id="status" role="status"></span>
+      <span id="position"></span>
+      <span id="chars" title="Unicode code points"></span>
+      <span id="words"></span>
+      <span id="size"></span>
+    </footer>
+  </main>
+  <div id="drop" hidden>Drop to open</div>
+  <dialog id="save">
+    <form method="dialog">
+      <h2>Save As…</h2>
+      <label>File name<input id="filename" required pattern="[^/]+" autocomplete="off"></label>
+      <label>File type<select id="type">
+        <option value="txt">Plain text (.txt)</option>
+        <option value="md">Markdown (.md)</option>
+        <option value="">Custom extension</option>
+      </select></label>
+      <label hidden id="customLabel">Extension<input id="custom" placeholder="e.g. log" pattern="[^/]+"></label>
+      <div class="actions"><button value="cancel" formnovalidate>Cancel</button><button value="save" class="primary">Choose location…</button></div>
+    </form>
+  </dialog>
+  <dialog id="message">
+    <form method="dialog">
+      <h2 id="heading"></h2>
+      <p id="detail"></p>
+      <div class="actions"><button id="cancel" value="cancel" autofocus>Cancel</button><button id="confirm" value="ok"></button></div>
+    </form>
+  </dialog>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

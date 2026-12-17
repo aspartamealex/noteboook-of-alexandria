@@ -1,0 +1,15 @@
+[
+  {"id":"english","language":"en","category":"short","prompt":"I love my friend B so I gonna"},
+  {"id":"simplified","language":"zh-Hans","category":"short","prompt":"今天的天气很好，所以我决定"},
+  {"id":"traditional","language":"zh-Hant","category":"short","prompt":"明天一起去雪梨大學如何？"},
+  {"id":"japanese","language":"ja","category":"short","prompt":"今日はちょっと疲れたので、"},
+  {"id":"zh-ja","language":"zh-ja","category":"short","prompt":"今日天気不錯！明日"},
+  {"id":"zh-en","language":"zh-en","category":"short","prompt":"这个assignment的deadline就在三小时后！我"},
+  {"id":"function","language":"python","category":"short","prompt":"def calculate_average(numbers):"},
+  {"id":"diary","language":"zh-en","category":"contextual","prompt":"今天又是忙碌的一天，早上起来就打开了PyCharm。\n本来想早点完成作业的，结果又花了两个小时procrastinate\n这个assignment的deadline就在三小时后！我"},
+  {"id":"mixed-diary","language":"zh-en","category":"contextual","prompt":"今天又是忙碌的一天，早上起来就打开了PyCharm。\n本来想早点完成作业的，结果又花了两个小时procrastinate\n这个assignment的deadline就在三小时后！但是我发现我的AI下线了，天呐，没有"},
+  {"id":"technical","language":"en","category":"contextual","prompt":"After initialization, the shell waits for user to input\nby printing a PROMPT (default as >>).\nAfter the user input the command, the command string will\nbe passed to a function called `input_formatter`. Which\ntakes in"},
+  {"id":"loops","language":"python","category":"contextual","prompt":"for i in range(len(cleaned)):\n        for j in range(len(cleaned[i])):"},
+  {"id":"academic","language":"en","category":"contextual","prompt":"1.2.1.\t Compare how your chosen tool complements your learning and project in Task 1.\nIn Task 1, I stored all the data locally using JSON files. By switching to MySQL in this task, I can now store and manage data in a real database, which is much more "},
+  {"id":"schedule","language":"en","category":"contextual","prompt":"1\tStudy and let Vercel run PHP\t19th Apr\n2\tSetup SQL and create sample databases\t21st Apr\n3\tIntegrate database into 3 webpages\t24th Apr\n4\tUse cookies to remember logged-in users\t25th Apr\n5\tIdentify three things that I understand SQL\t26th Apr\n6"}
+]

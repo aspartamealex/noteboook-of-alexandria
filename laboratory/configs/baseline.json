@@ -1,0 +1,15 @@
+{
+  "base_url": "http://localhost:11434",
+  "models": ["qwen2.5:1.5b", "noa-base:1.5b"],
+  "raw": true,
+  "stream": true,
+  "keep_alive": "10m",
+  "options": {
+    "temperature": 0.2,
+    "num_predict": 24,
+    "num_ctx": 2048,
+    "repeat_penalty": 1.2,
+    "repeat_last_n": 64,
+    "seed": 42
+  }
+}

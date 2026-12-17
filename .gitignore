@@ -1,0 +1,11 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+laboratory/results/
+
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
